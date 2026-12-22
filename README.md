@@ -5,9 +5,12 @@ manipulation using vision, proprioception and three-axis fingertip forces.
 It includes a typed equivariant tactile encoder, causal diffusion policy,
 future-force latent supervision, training with checkpoint recovery and streaming
 inference.
+
 ## Demo
 
-[▶ Watch Demo Video](https://github.com/anon-mity/Dex-EquiTact/raw/refs/heads/main/Dex-EquiTactvideo%20%281%29%203.mp4)
+
+https://github.com/user-attachments/assets/e4559b31-9a33-46a2-bc14-5a4513868b7d
+
 
 
 ## Method overview
